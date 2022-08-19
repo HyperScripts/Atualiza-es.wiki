@@ -1,3 +1,10 @@
 # ⚒ Atualizações
 
-### 📂 Group System => 50 %
+### 📂 Samu System => 80 %
+
+
+# ⚒ Novos sistemas
+
+### 📂 Group System => 60 %
+### 📂 Celular System => 50 %
+### 📂 Animations System => 30 %
